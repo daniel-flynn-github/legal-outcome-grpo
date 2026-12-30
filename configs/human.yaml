@@ -1,0 +1,3 @@
+dataset: data/human
+output_dir: models/human
+num_train_epochs: 5

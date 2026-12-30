@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Private data and generated files
+/data/
+/models/
+/predictions/
+/wandb/
+*.db
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+unsloth_compiled_cache/
+
+.vscode/
+.idea/

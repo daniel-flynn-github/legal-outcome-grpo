@@ -1,0 +1,3 @@
+dataset: data/machine
+output_dir: models/machine
+num_train_epochs: 3

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rlop"
+version = "1.0.0"
+description = "Reasoned legal outcome prediction with reinforcement fine-tuned LLMs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["datasketch", "numpy", "pandas>=2", "pydantic>=2", "PyYAML", "scikit-learn"]
+
+[project.optional-dependencies]
+api = ["linkup-sdk", "openai>=1"]
+gpu = ["datasets", "transformers", "trl", "unsloth", "vllm"]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905"]

@@ -1,0 +1,3 @@
+dataset: data/enriched_machine
+output_dir: models/enriched_machine
+num_train_epochs: 3
