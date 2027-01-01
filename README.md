@@ -4,7 +4,7 @@ Fine-tuning Qwen-2.5-7B with GRPO, the reinforcement learning algorithm populari
 
 This was my master's dissertation project at the University of Glasgow (2025), carried out with the legal technology company [LexAii](https://lexaii.com/). The full write-up is in [research_paper_2469113f.pdf](research_paper_2469113f.pdf).
 
-> **Note:** This repository has been reformatted since the dissertation was submitted. Notebooks and one-off scripts have been restructured into a package, some bugs have been fixed, and LexAii's case data has been removed, so it does not exactly match the version used for the paper. The paper itself is unchanged.
+> **Note:** This repository has been reformatted since the dissertation was submitted. Notebooks and one-off scripts have been restructured into a package, some bugs have been fixed, and LexAii's case data has been removed, so it does not exactly match the version used for the paper. The paper itself is unchanged. Claude, Anthropic's AI assistant, was used for this reworking of the repository, not for the content of the project itself: the original research, experiments and paper.
 
 ## Approach
 
