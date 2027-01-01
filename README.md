@@ -76,8 +76,3 @@ python -m rlop score predictions/*.jsonl
 | `src/rlop/prompts.py`, `rewards.py`, `train.py` | GRPO fine-tuning |
 | `src/rlop/evaluation/` | Sampling predictions and computing metrics |
 | `configs/` | One training configuration per dataset |
-
-## Differences from the paper
-
-- The configurations follow the final training scripts, which used a constant learning rate after 10% warm-up and no explicit weight decay. The paper describes a linear schedule with 5% warm-up and 0.1 weight decay.
-- The chain-of-thought and legal syllogism baselines, the significance tests and the text-similarity metrics are described in the paper but not included here.
